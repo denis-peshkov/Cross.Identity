@@ -7,6 +7,22 @@ Dates follow [GitHub Releases](https://github.com/denis-peshkov/Cross.Identity/r
 
 ---
 
+## v2.20.0 — 30 Nov 2026
+
+### Library
+
+- New `IExternalLoginProfileImages.GetConnectedAsync` — lean EF read of connected OAuth avatar URLs (`AvatarUrl ?? ProfileUrl`) for host profile UI; registered via `AddCrossIdentity` / external-login DI. Does not merge provider catalog or apply `CanUnlink` rules; `AccountEmail` is left unset (use communication endpoints or ExternalLoginGetAll for email).
+
+### Tests
+
+- `ExternalLoginProfileImagesTests`: avatar / ProfileUrl fallback / empty / unknown user / empty `UserAccountId`.
+
+### Documentation
+
+- XML docs on `IExternalLoginProfileImages` and DTOs; README External OAuth mentions lean `GetConnectedAsync`.
+
+---
+
 ## v2.19.0 — 25 Nov 2026
 
 ### Library
