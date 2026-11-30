@@ -8,7 +8,7 @@
 >
 > **Предыдущий план:** [`RELEASE-PLAN-2.19.0.md`](RELEASE-PLAN-2.19.0.md)
 >
-> Дельта: `origin/master...HEAD` — **0** коммитов · WT **8** файлов · **+270 / −1** (+ plan untracked). Open: L2.
+> Дельта: `origin/master...HEAD` — **1** коммит · **8** файлов · **+342 / −1**. Open C/H/M/L пустые.
 
 **CodeRabbit:**
 - не запускался.
@@ -31,12 +31,6 @@
 
 ## Низкий (техдолг / несогласованности)
 
-### L52. README silent on `IExternalLoginProfileImages`
-⬜ README External OAuth / host DI section does not mention the lean avatar read API. Short bullet or DI note: host must authorize `userAccountId`; full overview stays on ExternalLoginGetAll.
-
-### L53. Two DTO types in one file
-⬜ `ExternalLoginProfileImagesDto.cs` also defines `ExternalProfileImageDto`. Project preference: one type per file — split if keeping both public.
-
 ---
 
 ## Принято (осознанный trade-off)
@@ -44,6 +38,8 @@
 - Lean `GetConnectedAsync`: connected avatars only (`AvatarUrl ?? ProfileUrl`); no catalog merge / `CanUnlink` / account email (always null on this path).
 - Host authorizes `userAccountId` before call (same trust model as other user-scoped APIs).
 - Additive public API — not consumer-breaking (no BREAKING section).
+- Consumer docs: CHANGELOG + XML; README External OAuth mentions `IExternalLoginProfileImages.GetConnectedAsync` (no FLOWS stock step).
+- `ExternalLoginProfileImagesDto` + `ExternalProfileImageDto` kept in one file (paired public DTOs).
 
 ---
 
@@ -55,6 +51,8 @@
 | ✅ #M156 DI `TryAddScoped` registration | `AddExternalLogin` registers profile-images service |
 | ✅ #M157 Profile-images unit tests | Avatar / ProfileUrl fallback / empty / unknown / empty id |
 | ✅ #L54 CHANGELOG 2.20.0 | Consumer notes for new lean API |
+| ✅ #L52 README External OAuth profile images | README bullet: `IExternalLoginProfileImages.GetConnectedAsync` + host auth |
+| ✅ #L53 Two DTO types in one file | Dismissed — keep paired DTOs together |
 
 ---
 
@@ -67,6 +65,4 @@
 
 ## Приоритет фиксов
 
-1. L52 — README mention `IExternalLoginProfileImages`.
-2. L53 — split `ExternalProfileImageDto` into its own file (optional polish).
-3. Кросс-версионный backlog — [`TO-DO.md`](TO-DO.md).
+1. Кросс-версионный backlog — [`TO-DO.md`](TO-DO.md).

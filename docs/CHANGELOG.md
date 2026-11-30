@@ -19,7 +19,7 @@ Dates follow [GitHub Releases](https://github.com/denis-peshkov/Cross.Identity/r
 
 ### Documentation
 
-- XML docs on `IExternalLoginProfileImages` and DTOs.
+- XML docs on `IExternalLoginProfileImages` and DTOs; README External OAuth mentions lean `GetConnectedAsync`.
 
 ---
 
