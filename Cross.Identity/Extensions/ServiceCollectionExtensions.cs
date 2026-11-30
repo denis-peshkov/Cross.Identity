@@ -127,6 +127,7 @@ public static class ServiceCollectionExtensions
         services.Configure<ExternalLoginOptions>(configuration.GetSection(ExternalLoginOptions.SectionName));
         services.AddHttpClient(nameof(ExternalLoginService));
         services.TryAddScoped<IExternalLoginService, ExternalLoginService>();
+        services.TryAddScoped<IExternalLoginProfileImages, ExternalLoginProfileImages>();
 
         return services;
     }
