@@ -1,6 +1,6 @@
 ﻿# Cross.Identity — open backlog (`TO-DO`)
 
-**Id high-water (не переиспользовать ≤):** `C1` `H66` `M155` `L51`
+**Id high-water (не переиспользовать ≤):** `C1` `H67` `M157` `L54`
 
 ---
 
@@ -155,3 +155,8 @@ CodeRabbit: в `.cursor/skills/triage/SKILL.md` (и связанных usage) о
 - Last-login guard unchanged and folds into `CanUnlink`.
 - OAuth Complete link mode = `UserAccountId` present in state only (authenticated link).
 - `ReturnUrl` containing `ExternalLogins` (e.g. post-login redirect to settings) is sign-in, not link — no `NotAuthorizedException` for anonymous complete.
+- Lean `GetConnectedAsync`: connected avatars only (`AvatarUrl ?? ProfileUrl`); no catalog merge / `CanUnlink` / account email (always null on this path).
+- Host authorizes `userAccountId` before call (same trust model as other user-scoped APIs).
+- Additive public API — not consumer-breaking (no BREAKING section).
+- Consumer docs: CHANGELOG + XML; README External OAuth mentions `IExternalLoginProfileImages.GetConnectedAsync` (no FLOWS stock step).
+- `ExternalLoginProfileImagesDto` + `ExternalProfileImageDto` kept in one file (paired public DTOs).

@@ -1,6 +1,6 @@
 ﻿Ниже — **проблемы внутри библиотеки**, по уровню критичности. Аудит по дельте ветки относительно базовой ветки (обычно `master`).
 
-> **Версия:** `2.20.0` · **ветка:** `release/oauth-profile-images` · **база:** `origin/master` (`v2.19.0`) · **дата:** `2026-11-30`
+> **Версия:** `2.20.0` (closed) · **ветка:** `release/oauth-profile-images` · **база:** `origin/master` (`v2.19.0`) · **дата:** `2026-11-30`
 >
 > **Релиз (если есть):** https://github.com/denis-peshkov/Cross.Identity/releases/tag/v2.20.0
 >
@@ -8,12 +8,12 @@
 >
 > **Предыдущий план:** [`RELEASE-PLAN-2.19.0.md`](RELEASE-PLAN-2.19.0.md)
 >
-> Дельта: `origin/master...HEAD` — **1** коммит · **8** файлов · **+342 / −1**. Open C/H/M/L пустые.
+> Дельта: `origin/master...HEAD` — **2** коммита · **9** файлов · **+339 / −2**. Open C/H/M/L пустые.
 
 **CodeRabbit:**
 - не запускался.
 
-**PR:** —
+**PR:** [#39](https://github.com/denis-peshkov/Cross.Identity/pull/39) (Add lean connected OAuth profile image lookup).
 
 ---
 
@@ -65,4 +65,4 @@
 
 ## Приоритет фиксов
 
-1. Кросс-версионный backlog — [`TO-DO.md`](TO-DO.md).
+_(пусто — релиз `2.20.0` опубликован; открытый backlog → [`TO-DO.md`](TO-DO.md).)_
