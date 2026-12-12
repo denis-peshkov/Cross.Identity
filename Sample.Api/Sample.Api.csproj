@@ -20,7 +20,7 @@
     <PackageReference Include="Cross.PepperVault.Env" Version="1.2.0" />
 
     <PackageReference Include="Magick.NET.Core" Version="13.6.0" />
-    <PackageReference Include="Microsoft.AspNetCore.Mvc.Core" Version="2.3.0" />
+    <PackageReference Include="Microsoft.AspNetCore.Mvc.Core" Version="2.3.15" />
     <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="8.0.34" />
     <PackageReference Include="Microsoft.EntityFrameworkCore.InMemory" Version="8.0.34" />
     <PackageReference Include="Microsoft.Extensions.Http" Version="8.0.1" />
